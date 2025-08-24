@@ -1,3 +1,5 @@
+[![MSeeP.ai Security Assessment Badge](https://mseep.net/pr/hive-intel-crypto-mcp-nft-analytics-badge.png)](https://mseep.ai/app/hive-intel-crypto-mcp-nft-analytics)
+
 # Hive MCP NFT Analytics
 
 ## Overview
